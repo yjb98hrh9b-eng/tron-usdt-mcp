@@ -9,7 +9,7 @@ Use this skill whenever an agent or developer needs to validate a TRON address o
 
 ## Safety Rules
 - Never request, store, or transmit private keys, mnemonics, or WalletConnect signatures.
-- Always compare token contracts strictly against the official Tether USD TRC20 contract: `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`.
+- Always compare token contracts strictly against the official Tether USD TRC20 contract: `OFFICIAL_USDT_TRC20_CONTRACT in tron_usdt_mcp.py`.
 - Never trust payment screenshots as proof; rely solely on read-only TronGrid confirmation.
 
 ## Commands (Zero Dependencies — Python 3.10+)
