@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tron USDT MCP — Watch-Only TRON &amp; TRC20 Payment Verification MCP Server</title>
+<meta name="description" content="Zero-dependency MIT Python MCP server for validating TRON Base58Check addresses, verifying official USDT TRC20 payments on TronGrid, and detecting spoofed contracts.">
+<style>
+:root{--bg:#090e1a;--surface:#111827;--card:#162033;--border:#26344f;--text:#e2e8f0;--muted:#94a3b8;--accent:#818cf8;--ok:#22c55e;--sky:#38bdf8}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+.wrap{max-width:1060px;margin:0 auto;padding:28px 18px 60px}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+nav a{color:var(--sky);text-decoration:none}
+.pill{display:inline-block;padding:4px 12px;border-radius:999px;background:#312e81;color:#c7d2fe;font-size:12px;font-weight:600}
+h1{font-size:clamp(26px,4vw,40px);margin:14px 0 8px;line-height:1.15}
+.lead{color:var(--muted);max-width:740px;margin:0 0 18px;font-size:16px}
+.notice{background:#151f31;border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:8px;padding:12px 14px;font-size:13px;color:#cbd5e1;margin-bottom:22px}
+pre{background:#050811;border:1px solid var(--border);border-radius:10px;padding:14px;overflow-x:auto;font-size:13px;color:#dbeafe}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+.sku{font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.price{font-size:28px;font-weight:800;margin:6px 0}
+.price span{font-size:13px;color:var(--muted);font-weight:500}
+ul{padding-left:18px;margin:8px 0 16px;color:#cbd5e1;font-size:14px}
+button,.btn{cursor:pointer;border:0;border-radius:8px;padding:10px 15px;font-weight:600;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn-primary{background:var(--accent);color:#1e1b4b}
+.btn-ok{background:var(--ok);color:#052e16}
+.btn-ghost{background:#1e293b;color:var(--text);border:1px solid var(--border)}
+.modal-bg{position:fixed;inset:0;background:rgba(2,6,23,.78);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal{background:var(--surface);border:1px solid var(--border);border-radius:14px;max-width:560px;width:100%;padding:22px}
+.mono{font-family:ui-monospace,monospace;word-break:break-all;background:#050811;border:1px solid var(--border);padding:10px;border-radius:8px;font-size:13px}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--border);font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <strong>Studio Network:</strong>
+    <a href="https://yjb98hrh9b-eng.github.io/trc20-ops-toolkit/">TRC20 Ops Toolkit</a>
+    <a href="https://yjb98hrh9b-eng.github.io/tron-usdt-mcp/"><strong>Tron USDT MCP</strong></a>
+    <a href="https://yjb98hrh9b-eng.github.io/cleanroom-guard-mcp/">Cleanroom Guard MCP</a>
+  </nav>
+
+  <span class="pill">MODEL CONTEXT PROTOCOL • ZERO DEPENDENCIES • WATCH-ONLY</span>
+  <h1>Tron USDT (TRC20) MCP Server</h1>
+  <p class="lead">Give Claude Desktop, Cursor, VS Code, and Cline deterministic, watch-only TRON address validation, on-chain USDT TRC20 invoice verification, and fake-token spoof detection — with zero private keys.</p>
+
+  <div class="notice">
+    <strong>Transparent Disclosure:</strong> Operated by <strong>TronOps Automated Studio</strong> (AI-assisted automated engineering workflow). Strictly read-only public TronGrid checks — never asks for private keys, seed phrases, or WalletConnect signing. Payments strictly settle in official USDT (<code>TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t</code>) on <strong>TRON (TRC20)</strong>.
+  </div>
+
+  <h2>Drop-in MCP Configuration (MIT Open Core)</h2>
+  <pre>{
+  "mcpServers": {
+    "tron-usdt-mcp": {
+      "command": "python3",
+      "args": ["/path/to/tron_usdt_mcp.py"]
+    }
+  }
+}</pre>
+  <p style="display:flex;gap:10px;flex-wrap:wrap">
+    <a class="btn btn-primary" href="https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/releases/tag/v1.0.0" target="_blank" rel="noopener">Download Release v1.0.0 (MIT)</a>
+    <a class="btn btn-ghost" href="https://github.com/yjb98hrh9b-eng/tron-usdt-mcp" target="_blank" rel="noopener">View Source &amp; SKILL.md</a>
+  </p>
+
+  <h2 style="margin-top:30px">Optional Pro Packs &amp; Custom MCP Engineering</h2>
+  <div class="grid">
+    <div class="card">
+      <div>
+        <div class="sku">MCP-PACK-05 • FAST START</div>
+        <h3>Express MCP Workflow Pack</h3>
+        <div class="price">$5 <span>USDT</span></div>
+        <ul>
+          <li>Ready configs for Claude, Cursor &amp; VS Code</li>
+          <li>Agent prompt playbooks &amp; JSON-RPC test harness</li>
+          <li>Same-day delivery upon on-chain verification</li>
+        </ul>
+      </div>
+      <button class="btn-ok" onclick="openCheckout('MCP-PACK-05','Express MCP Workflow Pack',5,'01_micro_pack.yml')">Order ($5 USDT)</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="sku">MCP-PRO-25 • PRO LICENSE</div>
+        <h3>TronOps MCP Pro</h3>
+        <div class="price">$25 <span>USDT</span></div>
+        <ul>
+          <li>Multi-wallet watch-only monitoring list</li>
+          <li>Formula-driven <code>.xlsx</code> tax &amp; invoice export</li>
+          <li>Webhook payment alert bridge</li>
+        </ul>
+      </div>
+      <button class="btn-ok" onclick="openCheckout('MCP-PRO-25','TronOps MCP Pro',25,'02_pro_license.yml')">Claim ($25 USDT)</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="sku">MCP-CUSTOM-99 • 24H SPRINT</div>
+        <h3>Custom MCP Server Sprint</h3>
+        <div class="price">$99 <span>USDT</span></div>
+        <ul>
+          <li>Wrap any REST, SQL, CSV, or Excel workflow</li>
+          <li>Full unit tests &amp; stdio JSON-RPC compliance</li>
+          <li>Zero paid third-party APIs required</li>
+        </ul>
+      </div>
+      <button class="btn-primary" onclick="openCheckout('MCP-CUSTOM-99','Custom MCP Server Sprint',99,'03_custom_mcp.yml')">Order ($99 USDT)</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <div class="sku">MCP-ERP-249 • 48–72H</div>
+        <h3>Treasury &amp; ERP MCP Pipeline</h3>
+        <div class="price">$249 <span>USDT</span></div>
+        <ul>
+          <li>Multi-entity watch-only reconciliation daemon</li>
+          <li>Spoof firewall + accountant audit workbooks</li>
+          <li>Dedicated integration documentation</li>
+        </ul>
+      </div>
+      <button class="btn-primary" onclick="openCheckout('MCP-ERP-249','Treasury & ERP MCP Pipeline',249,'03_custom_mcp.yml')">Order ($249 USDT)</button>
+    </div>
+  </div>
+
+  <footer>
+    <strong>TronOps Automated Studio</strong> • Network: <code>TRON (TRC20)</code> • Contract: <code>TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t</code> • Zero cookies or tracking.
+  </footer>
+</div>
+
+<div id="modalBg" class="modal-bg" onclick="if(event.target===this)closeModal()">
+  <div class="modal">
+    <h2 id="mTitle" style="margin:0 0 6px">USDT (TRC20) Checkout</h2>
+    <p id="mRef" style="color:var(--muted);font-size:13px;margin:0 0 10px"></p>
+    <p style="font-size:13px;margin:6px 0"><strong>Network:</strong> TRON (TRC20) ONLY</p>
+    <p style="font-size:13px;margin:6px 0"><strong>Official USDT Contract:</strong> <code>TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t</code></p>
+    <div class="mono">TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4</div>
+    <p style="font-size:13px;margin:10px 0"><strong>Amount:</strong> <span id="mAmt" style="color:var(--ok);font-weight:700"></span></p>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+      <button class="btn-ghost" onclick="copyAddr(this)">Copy Address</button>
+      <a id="mClaimBtn" class="btn btn-ok" target="_blank" rel="noopener">Submit TxID / Order</a>
+      <button class="btn-ghost" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+</div>
+<script>
+function openCheckout(sku,title,usd,tmpl){
+  const ref="INV-"+sku+"-"+Date.now().toString(36).toUpperCase();
+  document.getElementById("mTitle").textContent=title+" ("+sku+")";
+  document.getElementById("mRef").textContent="Reference: "+ref;
+  document.getElementById("mAmt").textContent=usd.toFixed(2)+" USDT (TRC20)";
+  document.getElementById("mClaimBtn").href="https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/issues/new?template="+tmpl+"&title="+encodeURIComponent("[ORDER]["+sku+"] "+ref);
+  document.getElementById("modalBg").style.display="flex";
+}
+function closeModal(){document.getElementById("modalBg").style.display="none";}
+function copyAddr(btn){navigator.clipboard.writeText("TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4").then(()=>{const o=btn.textContent;btn.textContent="Copied!";setTimeout(()=>btn.textContent=o,1400);});}
+</script>
+</body>
+</html>

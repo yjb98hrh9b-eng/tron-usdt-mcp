@@ -1,0 +1,18 @@
+name: "Claim $25 TronOps MCP Pro License"
+description: "Claim MCP-PRO-25 ($25 USDT TRC20) — multi-wallet watchlist, Excel exporter & webhook alerts."
+title: "[CLAIM][MCP-PRO-25] "
+labels: ["order", "pro"]
+body:
+  - type: input
+    id: txid
+    attributes:
+      label: Official USDT (TRC20) TxID (25.00 USDT)
+      description: "Address: TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4 | Contract: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
+      placeholder: "64-hex transaction hash"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional Customization Notes (never paste private keys)
+      placeholder: "Preferred CSV/XLSX columns or webhook format."

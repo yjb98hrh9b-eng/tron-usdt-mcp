@@ -1,0 +1,23 @@
+name: "Order $5 Express MCP Workflow Pack"
+description: "Request MCP-PACK-05 ($5 USDT TRC20) — ready client configs, prompts & test harness."
+title: "[ORDER][MCP-PACK-05] "
+labels: ["order"]
+body:
+  - type: input
+    id: client
+    attributes:
+      label: Target MCP Client(s)
+      placeholder: "Claude Desktop, Cursor, VS Code, Cline, Windsurf..."
+    validations:
+      required: true
+  - type: input
+    id: txid
+    attributes:
+      label: Official USDT (TRC20) TxID (optional if requesting preview first)
+      description: "Send 5.00 USDT (TRC20) to TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4 (contract TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t)."
+      placeholder: "64-hex transaction hash"
+  - type: textarea
+    id: notes
+    attributes:
+      label: Workflow / Delivery Notes (do NOT share secrets or private keys)
+      placeholder: "Describe the watch-only check or automation config you need."

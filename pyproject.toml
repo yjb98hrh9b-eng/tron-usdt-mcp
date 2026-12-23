@@ -1,0 +1,18 @@
+[project]
+name = "tron-usdt-mcp"
+version = "1.0.0"
+description = "Zero-dependency watch-only TRON address validator and official USDT (TRC20) payment verification MCP server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+tron-usdt-mcp = "tron_usdt_mcp:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["tron_usdt_mcp"]
