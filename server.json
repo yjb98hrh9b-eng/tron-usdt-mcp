@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yjb98hrh9b-eng/tron-usdt-mcp",
+  "title": "TRON USDT (TRC20) Watch MCP",
+  "description": "Zero-dependency watch-only TRON address validator and official TRC20 USDT verifier.",
+  "version": "1.0.0",
+  "websiteUrl": "https://yjb98hrh9b-eng.github.io/tron-usdt-mcp/",
+  "repository": {
+    "url": "https://github.com/yjb98hrh9b-eng/tron-usdt-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/yjb98hrh9b-eng/tron-usdt-mcp/main/assets/logo-400x400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/releases/download/v1.0.0/tron-usdt-mcp.mcpb",
+      "fileSha256": "620a46923dfdf8fcfdd00b840776ff25d7ba999e5665b106968f319be03435e8",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -47,3 +47,23 @@ python3 test_mcp.py
 
 ### 3. Open-Standard Agent Skill
 Includes [`skills/tron-usdt-verify/SKILL.md`](./skills/tron-usdt-verify/SKILL.md) compatible with coding agents supporting `SKILL.md` on-demand loading.
+
+---
+
+## Managed 24h Batch Audits & Commercial Integration (AutoOps Studio)
+
+Need a turnkey 24-hour batch run, custom automation adapter, or zero-macro Excel deliverable built on top of this MIT tool?
+
+**Watch-Only TRC20 USDT Reconciliation & Spoof-Filter Setup**
+
+| Fixed-Price Package | Included Deliverable (24h turnaround) |
+|---|---|
+| **Tier 1 — Tx Audit ($29 / 24h)** | Watch-only verification script & spoofed-contract screening report for up to 100 transactions. |
+| **Tier 2 — Reconciler Pack ($49 / 24h)** | CSV/Excel invoice-to-TxID matcher using only the official Tether TRC20 contract. |
+| **Tier 3 — Ops Suite ($129 / 24h)** | End-to-end watch-only reconciliation workbook + HTML receipt generator & alert rules. |
+
+- **How ordering works (no upfront risk to either side):**
+  1. Open a structured **[24h Commercial Service Request](https://github.com/yjb98hrh9b-eng/tron-usdt-mcp/issues/new?template=commercial_service_request.yml)** or email **`24vivo@proton.me`** (`Subject: tron-usdt-mcp — Tier`).
+  2. Receive written scope confirmation + a locked invoice reference (`A-ORD-...`) supporting **`USDT (TRC20)`** directly or multi-chain **`USDC` (Base / Solana / Arbitrum / Polygon / Ethereum), `BTC`, `ETH`, `SOL`** via non-custodial settlement.
+  3. **Custom production starts only after written scope agreement and verified prepayment.**
+- **Disclosure:** AutoOps Studio is an async-only, AI-assisted engineering studio delivering deterministic, test-verified outputs (no voice/video calls; no legal/regulatory certification).
