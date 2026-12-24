@@ -1,4 +1,6 @@
 # tron-usdt-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yjb98hrh9b-eng-tron-usdt-mcp-cfdeb0c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yjb98hrh9b-eng-tron-usdt-mcp-cfdeb0c0)
+
 
 Validate TRON addresses offline. Transfer verification and token checks use read-only TronGrid requests. No signing or private keys are required.
 
